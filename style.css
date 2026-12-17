@@ -1,0 +1,28 @@
+body{
+    color: white;
+    background: #080808;
+}
+
+.header{
+    background: linear-gradient(#2c2c2c, #080808);
+}
+
+.header-inner{
+    align-items: center;
+    display: flex;
+    justify-content: center;
+}
+
+.header-logo{
+    height: 200px;
+    width: auto;
+}
+
+.footer{
+    font-size: 20px;
+    font-family: 'JetBrainsMono Nerd Font', monospace;
+    align-items: center;
+    justify-content: center;
+    display: flex;
+}
+
