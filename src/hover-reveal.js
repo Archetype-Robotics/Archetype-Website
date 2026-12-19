@@ -56,7 +56,7 @@ hoverArea.addEventListener("mouseout", function() {
   media.style.opacity = 0;
   logo.style.opacity = 1;
 });
-}, 200);
+}, 500);
 
 
 

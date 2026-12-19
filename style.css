@@ -1,7 +1,18 @@
+
+
+main {
+  flex: 1;
+  margin-top: 20vh;
+}
+
 body {
+	font-family: "JetBrainsMono Nerd Font", monospace; 
     color: white;
     background: #080808;
     background: linear-gradient(#080808, #2c2c2c);
+	min-height: 100vh;
+	flex-direction: column;
+	display: flex;
 }
 
 .header-inner { 
@@ -9,6 +20,25 @@ body {
 	justify-content: center;
     display: grid; 
     overflow: hidden; 
+}
+
+.typing{
+	transform: translateY(-50%);    
+	border-right: 2px solid rgba(255,255,255,.75);
+	overflow: hidden;
+	margin: 0 auto;
+	white-space: nowrap;
+  	animation: typewriter 2s steps(19) 1s 1 normal both,
+             blinkTextCursor 500ms steps(19) infinite normal;
+
+}
+@keyframes typewriter{
+  from{width: 0;}
+  to{width: 11.5em;}
+}
+@keyframes blinkTextCursor{
+  from{border-right-color: white;}
+  to{border-right-color: transparent;}
 }
 
 .tempLogoTransform {
@@ -33,18 +63,20 @@ body {
 	grid-column-start: 1; 
 }
 
+
 .footer {
     font-size: 1.5em;
-    font-family: 'JetBrainsMono Nerd Font', monospace;
     align-items: center;
     justify-content: center;
     display: flex;
     padding:50px;
+	position: static;
+	bottom: 0;
 }
 
 .menuButton {
-  background-color: transparent; 
   font-family: "JetBrainsMono Nerd Font", monospace; 
+  background-color: transparent; 
   font-size: 2em; 
   border: 0px; 
   color: white; 
@@ -59,7 +91,6 @@ body {
 }
 
 .center {
-  font-family: "JetBrainsMono Nerd Font", monospace; 
   font-size: 1em; 
   font-weight: 500; 
   align-items: center;
@@ -91,7 +122,6 @@ body {
 }
 
 .headerText {
-	font-family: 'JetBrainsMono Nerd Font', monospace;
 	font-size: 4em;
 	align-items: center;
 	display: flex;
@@ -102,12 +132,8 @@ body {
 }
 
 .headline {
-	font-family: 'JetBrainsMono Nerd Font', monospace;
-	font-size: 7em;
-	align-items: center;
-	display: flex;
-	justify-content: center;
-	margin-top: 300px;
-	margin-bottom: 0px;
-	padding-left:100px;
-}
+	margin-top: 10vh;
+d}
+
+
+
