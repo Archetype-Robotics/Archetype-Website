@@ -4,13 +4,10 @@ body {
     background: linear-gradient(#080808, #2c2c2c);
 }
 
-.header {
-  
-}
-
 .header-inner { 
     align-items: center;
-    display: flex; 
+	justify-content: center;
+    display: grid; 
     overflow: hidden;
 }
 
@@ -21,6 +18,10 @@ body {
 .header-logo {
     height: 10em;
     width: auto;
+	align-items: center;
+    display: flex;
+    justify-content: center;
+	transition: opacity 0.6s, color 0.2s;
 }
 
 .footer {

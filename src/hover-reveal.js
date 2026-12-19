@@ -4,11 +4,13 @@ var about = document.querySelector("#aboutButton");
 var contact = document.querySelector("#contactButton");
 var home = document.querySelector("#homeButton");
 var media = document.querySelector("#mediaButton");
+var logo = document.querySelector("#logoImage");
 
 about.style.opacity = 0;
 contact.style.opacity = 0;
 home.style.opacity = 0;
 media.style.opacity = 0;
+logo.style.opacity = 1
 
 //TODO: add mobile support by also supporting click / tap event 
 hoverArea.addEventListener("click", function() {
@@ -17,11 +19,13 @@ hoverArea.addEventListener("click", function() {
     contact.style.opacity = 1;
     home.style.opacity = 1; 
     media.style.opacity = 1;
+	logo.style.opacity = 0;
   } else {
     about.style.opacity = 0; 
     contact.style.opacity = 0;
     home.style.opacity = 0; 
     media.style.opacity = 0;
+	logo.style.opacity = 1;
   }  
 });
 
@@ -41,6 +45,7 @@ hoverArea.addEventListener("mouseover", function() {
   contact.style.opacity = 1;
   home.style.opacity = 1; 
   media.style.opacity = 1;
+  logo.style.opacity = 0;
 });
 
 hoverArea.addEventListener("mouseout", function() {
@@ -48,6 +53,7 @@ hoverArea.addEventListener("mouseout", function() {
   contact.style.opacity = 0;
   home.style.opacity = 0; 
   media.style.opacity = 0;
+  logo.style.opacity = 1;
 });
 
 about.addEventListener("click", function() {
