@@ -80,7 +80,7 @@ body {
   font-size: 2em; 
   border: 0px; 
   color: white; 
-  font-weight: 400; 
+  font-weight: 700; 
   align-items: center;
   display: flex;
   justify-content: center;
@@ -88,6 +88,7 @@ body {
   padding-right: 20px;
   margin: 10px;
   transition: opacity 0.2s, color 0.2s;
+  letter-spacing: 0.2vh;
 }
 
 .center {
@@ -105,7 +106,7 @@ body {
 }
 
 .big {
-  font-size: 4em;
+  font-size: 5em;
   font-weight: bold;
 }
 
@@ -133,7 +134,7 @@ body {
 
 .headline {
 	margin-top: 10vh;
-d}
+}
 
 
 
