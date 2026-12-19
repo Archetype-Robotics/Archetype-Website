@@ -8,7 +8,7 @@ body {
     place-items: center;
 	justify-content: center;
     display: grid; 
-    overflow: hidden;
+    overflow: hidden; 
 }
 
 .tempLogoTransform {
@@ -30,7 +30,7 @@ body {
     justify-content: center;
 	transition: opacity 0.2s;
 	grid-row-start: 1;
-	grid-column-start: 1;
+	grid-column-start: 1; 
 }
 
 .footer {

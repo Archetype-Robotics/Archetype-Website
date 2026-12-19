@@ -19,13 +19,13 @@ hoverArea.addEventListener("click", function() {
     contact.style.opacity = 1;
     home.style.opacity = 1; 
     media.style.opacity = 1;
-	logo.style.opacity = 0;
+	  logo.style.opacity = 0;
   } else {
     about.style.opacity = 0; 
     contact.style.opacity = 0;
     home.style.opacity = 0; 
     media.style.opacity = 0;
-	logo.style.opacity = 1;
+	  logo.style.opacity = 1;
   }  
 });
 
@@ -40,7 +40,8 @@ for (let element of arrayElements) {
   }); 
 }
 
-hoverArea.addEventListener("mouseover", function() {
+setInterval(() => {
+  hoverArea.addEventListener("mouseover", function() {
   about.style.opacity = 1; 
   contact.style.opacity = 1;
   home.style.opacity = 1; 
@@ -55,6 +56,9 @@ hoverArea.addEventListener("mouseout", function() {
   media.style.opacity = 0;
   logo.style.opacity = 1;
 });
+}, 200);
+
+
 
 about.addEventListener("click", function() {
   window.location.href = "/about/"  
