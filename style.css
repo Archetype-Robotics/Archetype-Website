@@ -5,7 +5,7 @@ body {
 }
 
 .header-inner { 
-    align-items: center;
+    place-items: center;
 	justify-content: center;
     display: grid; 
     overflow: hidden;
@@ -15,13 +15,22 @@ body {
   transform: translateY(-25px);
 }
 
+.menu-header{
+	display: flex;
+	align-items: center;
+	justify-content: center;
+	grid-row-start: 1;
+    grid-column-start: 1;
+}
 .header-logo {
     height: 10em;
     width: auto;
 	align-items: center;
-    display: flex;
+    display: grid;
     justify-content: center;
-	transition: opacity 0.6s, color 0.2s;
+	transition: opacity 0.2s;
+	grid-row-start: 1;
+	grid-column-start: 1;
 }
 
 .footer {
@@ -46,7 +55,7 @@ body {
   padding-left: 20px; 
   padding-right: 20px;
   margin: 10px;
-  transition: opacity 0.6s, color 0.2s;
+  transition: opacity 0.2s, color 0.2s;
 }
 
 .center {
