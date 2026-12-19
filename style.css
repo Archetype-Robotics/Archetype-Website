@@ -1,41 +1,103 @@
-body{
+body {
     color: white;
     background: #080808;
     background: linear-gradient(#080808, #2c2c2c);
 }
 
-.header{
+.header {
+  
 }
 
-.header-inner{
+.header-inner { 
     align-items: center;
-    display: flex;
-    justify-content: center;
+    display: flex; 
+    overflow: hidden;
 }
 
-.header-logo{
+.tempLogoTransform {
+  transform: translateY(-25px);
+}
+
+.header-logo {
     height: 10em;
     width: auto;
 }
 
-.footer{
+.footer {
     font-size: 1.5em;
     font-family: 'JetBrainsMono Nerd Font', monospace;
     align-items: center;
     justify-content: center;
     display: flex;
-	padding:50px;
+    padding:50px;
 }
 
-.headline{
+.menuButton {
+  background-color: transparent; 
+  font-family: "JetBrainsMono Nerd Font", monospace; 
+  font-size: 2em; 
+  border: 0px; 
+  color: white; 
+  font-weight: 400; 
+  align-items: center;
+  display: flex;
+  justify-content: center;
+  padding-left: 20px; 
+  padding-right: 20px;
+  margin: 10px;
+  transition: opacity 0.6s;
+}
+
+.center {
+  font-family: "JetBrainsMono Nerd Font", monospace; 
+  font-size: 1em; 
+  font-weight: 500; 
+  align-items: center;
+  display: flex;
+  justify-content: center; 
+  margin-bottom:30px;
+}
+
+.huge {
+  font-size: 7em;
+  font-weight: bold;
+}
+
+.big {
+  font-size: 4em;
+  font-weight: bold;
+}
+
+.medium {
+  font-size: 2em; 
+}
+
+.bottomPadded {
+  margin-bottom: 275px;
+}
+
+.topPadded {
+  margin-top: 275px;
+}
+
+.headerText {
 	font-family: 'JetBrainsMono Nerd Font', monospace;
-	font-size: 10em;
+	font-size: 4em;
+	align-items: center;
+	display: flex;
+	justify-content: center;
+	margin-top: 30px;
+	margin-bottom: 0px;
+	padding-left:100px;
+}
+
+.headline {
+	font-family: 'JetBrainsMono Nerd Font', monospace;
+	font-size: 7em;
 	align-items: center;
 	display: flex;
 	justify-content: center;
 	margin-top: 300px;
-	margin-bottom: 350px;
+	margin-bottom: 0px;
 	padding-left:100px;
 }
-
-

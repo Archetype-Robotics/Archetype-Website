@@ -1,5 +1,7 @@
 <!doctype html>
+<!-- TODO: get scaling done!!! -->
 <html lang="en-US">
+    <script type="module" src="/src/hover-reveal.js"></script>     
     <head>
         <title> Archetype Robotics </title>
         <link rel="stylesheet" href="style.css">
@@ -7,13 +9,21 @@
     </head>
     <body>
         <header class="header" >
-            <div class="header-inner">
-                <img class="header-logo" src="assets/2834A-LogoFull-NoBg.png" alt="2834A Logo"  />
+            <div class="header-inner" id="hoverArea">
+                <img class="header-logo tempLogoTransform" id="logoImage" src="/assets/2834A-LogoFull-NoBg.png" alt="2834A Logo"  />
+                <button class="menuButton tempLogoTransform" id="homeButton">home</button>
+                <button class="menuButton tempLogoTransform" id="aboutButton">about</button>
+                <button class="menuButton tempLogoTransform" id="mediaButton">media</button>
+                <button class="menuButton tempLogoTransform" id="contactButton">contact</button> 
             </div>
         </header>
         <main>
-			<h1 class=headline> Achieve <br> perfection. <h1>
-        </main>
+          <h1 class="center huge topPadded"> Achieve Perfection. <h1> 
+              <div class="center bottomPadded">  
+                   
+                <!-- this is directly below the quote, add something cool here--> 
+              </div> 
+        </main> 
         <footer class="footer">
             <p> contact@ArchetypeRobotics.org - Archetype Robotics - 2026 <p>    
         </footer>
