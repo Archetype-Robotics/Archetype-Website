@@ -7,7 +7,7 @@ main {
 
 body {
 	font-family: "JetBrainsMono Nerd Font", monospace; 
-    color: white;
+    color: #e5e5e5;
     background: #080808;
     background: linear-gradient(#080808, #2c2c2c);
 	min-height: 100vh;
@@ -20,6 +20,11 @@ body {
 	justify-content: center;
     display: grid; 
     overflow: hidden; 
+}
+
+.hyperlink {
+	text-decoration: none;
+	color: #e5e5e5;
 }
 
 .typing{
@@ -69,7 +74,7 @@ body {
     align-items: center;
     justify-content: center;
     display: flex;
-    padding:50px;
+    padding:15px;
 	position: static;
 	bottom: 0;
 }
@@ -79,7 +84,7 @@ body {
   background-color: transparent; 
   font-size: 2em; 
   border: 0px; 
-  color: white; 
+  color: #e5e5e5; 
   font-weight: 700; 
   align-items: center;
   display: flex;
