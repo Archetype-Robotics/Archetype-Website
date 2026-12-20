@@ -1,5 +1,3 @@
-
-
 main {
   flex: 1;
   margin-top: 20vh;
@@ -22,24 +20,33 @@ body {
     overflow: hidden; 
 }
 
-.typing{
-	transform: translateY(-50%);    
-	border-right: 2px solid rgba(255,255,255,.75);
-	overflow: hidden;
-	margin: 0 auto;
-	white-space: nowrap;
-  	animation: typewriter 2s steps(19) 1s 1 normal both,
-             blinkTextCursor 500ms steps(19) infinite normal;
 
+.typing {
+  font-family: monospace;
+  font-size: clamp(1rem, 4vw, 2rem);  /* shrinks on phones, grows on desktops */
+  display: block;
+  max-width: 100%;                    /* never wider than its container */
+  transform: translateY(-50%);
+  border-right: 2px solid rgba(255,255,255,.75);
+  overflow: hidden;
+  margin: 0 auto;
+  white-space: nowrap;
+  width: 19ch;
+  animation:
+    typewriter 2s steps(19) 1s 1 normal both,
+    blinkTextCursor 1s steps(1, end) infinite;
 }
-@keyframes typewriter{
-  from{width: 0;}
-  to{width: 11.5em;}
+
+@keyframes typewriter {
+  from { width: 0; }
+  to   { width: 19ch; }
 }
-@keyframes blinkTextCursor{
-  from{border-right-color: white;}
-  to{border-right-color: transparent;}
+
+@keyframes blinkTextCursor {
+  0%  { border-right-color: white; }
+  50% { border-right-color: transparent; }
 }
+
 
 .tempLogoTransform {
   transform: translateY(-25px);
@@ -69,7 +76,7 @@ body {
     align-items: center;
     justify-content: center;
     display: flex;
-    padding:50px;
+    padding:5%;
 	position: static;
 	bottom: 0;
 }
@@ -84,9 +91,9 @@ body {
   align-items: center;
   display: flex;
   justify-content: center;
-  padding-left: 20px; 
-  padding-right: 20px;
-  margin: 10px;
+  padding-left: 5%; 
+  padding-right: 3%;
+  margin: 5%;
   transition: opacity 0.2s, color 0.2s;
   letter-spacing: 0.2vh;
 }
@@ -97,7 +104,7 @@ body {
   align-items: center;
   display: flex;
   justify-content: center; 
-  margin-bottom:30px;
+  margin-bottom: 5%;
 }
 
 .huge {
@@ -115,11 +122,11 @@ body {
 }
 
 .bottomPadded {
-  margin-bottom: 275px;
+  margin-bottom: 10%;
 }
 
 .topPadded {
-  margin-top: 275px;
+  margin-top: 10%;
 }
 
 .headerText {
@@ -127,9 +134,9 @@ body {
 	align-items: center;
 	display: flex;
 	justify-content: center;
-	margin-top: 30px;
+	margin-top: 5%;
 	margin-bottom: 0px;
-	padding-left:100px;
+	padding-left: 10%x;
 }
 
 .headline {
