@@ -13,13 +13,22 @@ body {
 	min-height: 100vh;
 	flex-direction: column;
 	display: flex;
+	text-align: center;
+}
+
+.header {
+	margin-bottom: 4vh;
+}
+
+@view-transition {
+  navigation: auto;
 }
 
 .header-inner { 
     place-items: center;
 	justify-content: center;
     display: grid; 
-    overflow: hidden; 
+    overflow: hidden;
 }
 
 .hyperlink {
@@ -31,9 +40,10 @@ body {
 	transform: translateY(-50%);    
 	border-right: 2px solid rgba(255,255,255,.75);
 	overflow: hidden;
+	display: flex;
 	margin: 0 auto;
 	white-space: nowrap;
-  	animation: typewriter 2s steps(19) 1s 1 normal both,
+  	animation: typewriter 0.9s steps(19) 1s 1 normal both,
              blinkTextCursor 500ms steps(19) infinite normal;
 
 }
@@ -113,6 +123,7 @@ body {
 .big {
   font-size: 5em;
   font-weight: bold;
+  letter-spacing: 0.4vh;
 }
 
 .medium {
