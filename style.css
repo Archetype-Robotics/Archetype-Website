@@ -1,13 +1,13 @@
-
-
 main {
   flex: 1;
   margin-top: 20vh;
+  font-size: 1vw;
 }
 
 body {
 	font-family: "JetBrainsMono Nerd Font", monospace; 
-    color: #e5e5e5;
+
+	color: #e5e5e5;
     background: #080808;
     background: linear-gradient(#080808, #2c2c2c);
 	min-height: 100vh;
@@ -16,9 +16,10 @@ body {
 	text-align: center;
 }
 
-.header {
+header {
 	margin-bottom: 4vh;
 }
+
 
 @view-transition {
   navigation: auto;
@@ -43,13 +44,13 @@ body {
 	display: flex;
 	margin: 0 auto;
 	white-space: nowrap;
-  	animation: typewriter 0.9s steps(19) 1s 1 normal both,
+  	animation: typewriter 1.5s steps(19) 1s 1 normal both,
              blinkTextCursor 500ms steps(19) infinite normal;
 
 }
 @keyframes typewriter{
-  from{width: 0;}
-  to{width: 11.5em;}
+  from{width: 0}
+  to{width: 11.4em;}
 }
 @keyframes blinkTextCursor{
   from{border-right-color: white;}
@@ -92,7 +93,7 @@ body {
 .menuButton {
   font-family: "JetBrainsMono Nerd Font", monospace; 
   background-color: transparent; 
-  font-size: 2em; 
+  font-size: 2em;
   border: 0px; 
   color: #e5e5e5; 
   font-weight: 700; 
@@ -103,7 +104,7 @@ body {
   padding-right: 20px;
   margin: 10px;
   transition: opacity 0.2s, color 0.2s;
-  letter-spacing: 0.2vh;
+  letter-spacing: 0.1em;
 }
 
 .center {
@@ -112,7 +113,7 @@ body {
   align-items: center;
   display: flex;
   justify-content: center; 
-  margin-bottom:30px;
+  margin-bottom:2vh;
 }
 
 .huge {
