@@ -1,10 +1,10 @@
 
-#The website for 2834A, Archetype Robotics
+# The website for 2834A, Archetype Robotics
 
 Simple site to display information about our team. 
 Hosted through Github Pages and displayed at https://https:archetyperobotics.org
 
-#Locally hosting the site
+# locally hosting the site
 
 ```
 cd path/to/Archetype-Website
