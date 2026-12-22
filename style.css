@@ -1,7 +1,10 @@
+@import url("https://www.nerdfonts.com/assets/css/webfont.css");
+
+
 main {
   flex: 1;
   margin-top: 20vh;
-  font-size: 1vw;
+  font-size: 0.8vw;
 }
 
 body {
@@ -17,7 +20,7 @@ body {
 }
 
 header {
-	margin-bottom: 4vh;
+	margin-bottom: 3vh;
 }
 
 
@@ -44,7 +47,7 @@ header {
 	display: flex;
 	margin: 0 auto;
 	white-space: nowrap;
-  	animation: typewriter 1.5s steps(19) 1s 1 normal both,
+  	animation: typewriter 1.2s steps(19) 1s 1 normal both,
              blinkTextCursor 500ms steps(19) infinite normal;
 
 }
@@ -69,7 +72,7 @@ header {
     grid-column-start: 1;
 }
 .header-logo {
-    height: 10em;
+    height: 12em;
     width: auto;
 	align-items: center;
     display: grid;
@@ -80,8 +83,8 @@ header {
 }
 
 
-.footer {
-    font-size: 1.5em;
+footer {
+    font-size: 1.1em;
     align-items: center;
     justify-content: center;
     display: flex;
@@ -93,22 +96,21 @@ header {
 .menuButton {
   font-family: "JetBrainsMono Nerd Font", monospace; 
   background-color: transparent; 
-  font-size: 2em;
+  font-size: 2.2em;
   border: 0px; 
   color: #e5e5e5; 
   font-weight: 700; 
   align-items: center;
   display: flex;
   justify-content: center;
-  padding-left: 20px; 
-  padding-right: 20px;
+  padding-left: 30px; 
+  padding-right: 30px;
   margin: 10px;
   transition: opacity 0.2s, color 0.2s;
   letter-spacing: 0.1em;
 }
 
 .center {
-  font-size: 1em; 
   font-weight: 500; 
   align-items: center;
   display: flex;
